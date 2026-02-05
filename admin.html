@@ -2,22 +2,27 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Hospital Admin Sign Up</title>
+    <link rel="stylesheet" href="style.css">
 </head>
-<body>
-    <section class="loginpage">
-    <div class="login">
-        <h1>ADMIN LOGIN</h1>
-            <div class="admin">
-        <input  class="enter" type="text" placeholder="Enter hospital name">
-        <input class="enter"type="text" placeholder=" password">
-        <input class="enter" type="text" placeholder="loaction">
-        <p id="error"> invalid username or password</p>
-    </div>
-    </div>
-    </section>
+<body class="adb">
 
-    
+    <div class="container1">
+        <h2>Hospital Admin Registration</h2>
+
+        <form id="signupForm">
+            <label class="lbl">Hospital Name</label>
+            <input class="in1"  type="text" id="hospitalName" placeholder="Enter hospital name">
+
+            <label class="lbl">Password</label>
+            <input class="in1" type="password" id="password" placeholder="Enter password">
+
+            <button class="btn7"type="submit">Sign Up</button>
+
+            <p id="message"></p>
+        </form>
+    </div>
+
+    <script src="script.js"></script>
 </body>
 </html>

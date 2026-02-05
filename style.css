@@ -5,8 +5,8 @@
   font-family: Arial, Helvetica, sans-serif;
 }
 
-body {
-  background: #bc5bed;
+body.login-page {
+  background: #6ed26e;
   color: #333;
 }
 
@@ -36,7 +36,7 @@ body {
     padding-top: 50px;
     font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
     font-size:100px;
-    color: #fbaadf;
+    color: #1aa3a3;
 }
 
 /* Hero section */
@@ -242,27 +242,59 @@ header {
 }
 
 /*admin*/
-.admin{
-  display:block;
-  background-color: #32c671;
-   
+
+body.abd {
+    font-family: Arial, sans-serif;
+    background-color: #e8f0fe;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+.container1 {
+    background-color: #ffffff;
+    padding: 25px;
+    width: 350px;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
 }
 
-.login{
-  width: 280px;
-  padding: 25px;
+h2 {
+    text-align: center;
+    margin-bottom: 20px;
 }
 
-.loginpage{
-  display: flex;
-  
-  width: 280px;
-  padding: 30px;
-  color: #1aa3a3;
-
-  padding-left: 200px;
-
+.lbl {
+    font-weight: bold;
+    margin-top: 10px;
+    display: block;
 }
-.enter{
-  display:block;
+
+.in1 {
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+    margin-bottom: 15px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+.btn7 {
+    width: 100%;
+    padding: 10px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.btn7:hover {
+    background-color: #0056b3;
+}
+
+#message {
+    text-align: center;
+    margin-top: 10px;
+    font-weight: bold;
 }
